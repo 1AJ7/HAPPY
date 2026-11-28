@@ -4,25 +4,25 @@ const CONFIG = {
   // QUIZ: troque perguntas, alternativas e "certa" (posição da resposta certa, começando em 0).
   // Os textos abaixo são apenas EXEMPLOS.
   quiz: [
-    {q:"Qual é a comida favorita do KAKA?",o:["Pizza","Churrasco","Lasanha","Hambúrguer"],certa:0},
+    {q:"Qual é a comida favorita da KAKA?",o:["Pizza","Churrasco","Lasanha","Hambúrguer"],certa:3},
     {q:"Qual seria o destino de viagem dos sonhos?",o:["Paris","Japão","Nova York","Praia paradisíaca"],certa:3},
-    {q:"Qual é a maior mania do KAKA?",o:["Chegar atrasado","Mexer no celular","Contar piadas","Dormir tarde"],certa:2},
-    {q:"Qual música não pode faltar?",o:["Música A","Música B","Música C","Música D"],certa:1},
-    {q:"Qual é a maior qualidade do KAKA?",o:["Bom humor","Lealdade","Generosidade","Criatividade"],certa:1},
+    {q:"Qual é a maior mania da KAKA?",o:["Chegar atrasado","Mexer no celular","Contar piadas","Dormir tarde"],certa:1},
+    {q:"Qual cantor não pode faltar?",o:["ANITTA","OROCHI","VEIGH","MC KEVIN"],certa:1},
+    {q:"Qual é a maior qualidade da KAKA?",o:["Bom humor","Lealdade","Generosidade","Criatividade"],certa:1},
     {q:"O que o KAKA escolheria para um dia perfeito?",o:["Estar com os amigos","Viajar","Jogar","Descansar"],certa:0},
-    {q:"Qual presente seria mais esperado?",o:["Uma viagem","Um tênis","Um jogo","Uma surpresa"],certa:3}
+    {q:"Qual presente seria mais esperado?",o:["Uma viagem","Um tênis","Um jogo","Uma surpresa"],certa:0}
   ],
   // Resultado final por pontuação (acertos mínimos, título, texto)
   resultados:[
-    {min:6,t:"Você é lendário! 🏆",x:"Quase perfeito! Ninguém te conhece como você mesmo."},
+    {min:6,t:"Você é lendário! 🏆",x:"Quase perfeito! nem minha familia sabe tanto."},
     {min:3,t:"Muito bem! 🎉",x:"Você foi bem, mas ainda restam segredos por aí."},
-    {min:0,t:"Aniversariante misterioso 🕵️",x:"Nem o quiz te decifrou. Isso é parte do seu charme!"}
+    {min:0,t:"Aniversariante misterioso 🕵️",x:"voçe me conhece da onde ? "}
   ],
   // PRESENTES: edite as mensagens
   presentes:[
-    "💖 Mensagem carinhosa: escreva aqui algo de coração para o KAKA.",
-    "😂 Mensagem divertida: escreva aqui uma piada interna ou provocação carinhosa.",
-    "🌟 Surpresa final: escreva aqui o grande presente ou a promessa especial!"
+    "💖 Mensagem carinhosa: voce é bonita garota.",
+    "😂 Mensagem divertida: o isaque vai ficar com ciumes .",
+    "🌟 Surpresa final: Realize todos seus sonhos"
   ],
   // GALERIA: troque os arquivos em /imagens e as legendas
   fotos:[
